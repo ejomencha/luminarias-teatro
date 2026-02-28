@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Luminarias Teatro - Donde la luz encuentra la historia. Grupo de teatro con producciones que iluminan el alma.">
+    <meta name="theme-color" content="#0A0A0A">
+    <title>Luminarias Teatro | Donde la luz encuentra la historia</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Cormorant+SC:wght@400;600&family=Raleway:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/curtain.css">
+    <link rel="stylesheet" href="css/sections.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <!-- Skip to content (accessibility) -->
+    <a href="#main" class="sr-only">Saltar al contenido principal</a>
+
+    <!-- ==========================================
+         CURTAIN OVERLAY
+         ========================================== -->
+    <div id="curtain-overlay" class="curtain-overlay" aria-hidden="true">
+        <div class="curtain-panel curtain-panel--left"></div>
+        <div class="curtain-panel curtain-panel--right"></div>
+        <div class="curtain-valance"></div>
+    </div>
+
+    <!-- ==========================================
+         NAVIGATION
+         ========================================== -->
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav__logo">
+            <span class="nav__logo-text">Luminarias</span>
+            <span class="nav__logo-sub">Teatro</span>
+        </a>
+
+        <button class="nav__hamburger" id="nav-hamburger" aria-label="Abrir menú" aria-expanded="false">
+            <span class="nav__hamburger-line"></span>
+            <span class="nav__hamburger-line"></span>
+            <span class="nav__hamburger-line"></span>
+        </button>
+
+        <ul class="nav__menu" id="nav-menu">
+            <li><a href="#nosotros" class="nav__link">Nosotros</a></li>
+            <li><a href="#producciones" class="nav__link">Producciones</a></li>
+            <li><a href="#elenco" class="nav__link">Elenco</a></li>
+            <li><a href="#galeria" class="nav__link">Galería</a></li>
+            <li><a href="#contacto" class="nav__link">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- ==========================================
+         MAIN CONTENT
+         ========================================== -->
+    <main id="main">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="hero">
+            <div class="hero__content">
+                <div class="hero__logo-icon">
+                    <!-- Flame/light SVG icon -->
+                    <svg viewBox="0 0 64 64" class="hero__flame" aria-hidden="true">
+                        <path d="M32 4C32 4 18 22 18 38C18 46 24 54 32 56C40 54 46 46 46 38C46 22 32 4 32 4Z" fill="none" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M32 20C32 20 26 30 26 38C26 42 28 46 32 48C36 46 38 42 38 38C38 30 32 20 32 20Z" fill="currentColor" opacity="0.3"/>
+                    </svg>
+                </div>
+                <h1 class="hero__title">Luminarias<br><span class="hero__title-accent">Teatro</span></h1>
+                <div class="hero__divider"></div>
+                <p class="hero__tagline">Donde la luz encuentra la historia</p>
+                <a href="#producciones" class="hero__cta">Descubre Nuestro Mundo</a>
+            </div>
+            <div class="hero__scroll-indicator" aria-hidden="true">
+                <span class="hero__scroll-text">Scroll</span>
+                <div class="hero__scroll-arrow">
+                    <svg viewBox="0 0 24 24" width="20" height="20">
+                        <path d="M12 5v14M5 12l7 7 7-7" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- NOSOTROS / ABOUT -->
+        <section class="section section--alt" id="nosotros">
+            <div class="container">
+                <div class="section__header" data-animate>
+                    <span class="section__label">Nosotros</span>
+                    <h2 class="section__title">Nuestra Historia</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="about">
+                    <div class="about__image-wrapper" data-animate data-animate-delay="0.2">
+                        <div class="about__image" style="background-image: url('https://picsum.photos/600/800?random=1')"></div>
+                    </div>
+                    <div class="about__content" data-animate data-animate-delay="0.3">
+                        <p class="about__text">
+                            Luminarias Teatro nació en 2018 de un sueño compartido: crear un espacio donde las historias cobren vida bajo la luz de la imaginación. Somos un colectivo de artistas apasionados que cree en el poder transformador del teatro.
+                        </p>
+                        <p class="about__text">
+                            Cada producción es una invitación a explorar las profundidades del alma humana. Desde clásicos reinventados hasta creaciones originales, nuestro escenario es un lienzo donde las emociones se pintan con palabras, movimiento y luz.
+                        </p>
+                        <p class="about__text">
+                            Con más de 20 producciones y miles de espectadores tocados por nuestras historias, seguimos encendiendo luminarias en cada función, iluminando caminos que conectan corazones.
+                        </p>
+                        <div class="about__stats">
+                            <div class="about__stat">
+                                <span class="about__stat-number">7</span>
+                                <span class="about__stat-label">Años en escena</span>
+                            </div>
+                            <div class="about__stat">
+                                <span class="about__stat-number">24</span>
+                                <span class="about__stat-label">Producciones</span>
+                            </div>
+                            <div class="about__stat">
+                                <span class="about__stat-number">15K+</span>
+                                <span class="about__stat-label">Espectadores</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRODUCCIONES / SHOWS -->
+        <section class="section" id="producciones">
+            <div class="container">
+                <div class="section__header" data-animate>
+                    <span class="section__label">Producciones</span>
+                    <h2 class="section__title">En Escena</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="shows-grid">
+                    <article class="show-card" data-animate data-animate-delay="0.1">
+                        <div class="show-card__image" style="background-image: url('https://picsum.photos/400/530?random=10')"></div>
+                        <div class="show-card__content">
+                            <span class="show-card__badge">En temporada</span>
+                            <h3 class="show-card__title">Sombras de Cristal</h3>
+                            <p class="show-card__dates">Marzo - Abril 2026 | Teatro Municipal</p>
+                            <p class="show-card__synopsis">Una familia enfrenta los reflejos de su pasado cuando un secreto largamente guardado sale a la luz en una noche de tormenta.</p>
+                            <a href="#" class="show-card__link">Ver más</a>
+                        </div>
+                    </article>
+
+                    <article class="show-card" data-animate data-animate-delay="0.2">
+                        <div class="show-card__image" style="background-image: url('https://picsum.photos/400/530?random=11')"></div>
+                        <div class="show-card__content">
+                            <span class="show-card__badge show-card__badge--upcoming">Próximamente</span>
+                            <h3 class="show-card__title">El Jardín de las Voces</h3>
+                            <p class="show-card__dates">Mayo 2026 | Centro Cultural</p>
+                            <p class="show-card__synopsis">En un jardín mágico donde las plantas hablan, una joven descubre que las historias que nos contamos pueden cambiar el mundo.</p>
+                            <a href="#" class="show-card__link">Ver más</a>
+                        </div>
+                    </article>
+
+                    <article class="show-card" data-animate data-animate-delay="0.3">
+                        <div class="show-card__image" style="background-image: url('https://picsum.photos/400/530?random=12')"></div>
+                        <div class="show-card__content">
+                            <span class="show-card__badge show-card__badge--past">Archivo</span>
+                            <h3 class="show-card__title">Cenizas del Amanecer</h3>
+                            <p class="show-card__dates">Noviembre 2025 | Teatro Nacional</p>
+                            <p class="show-card__synopsis">Dos extraños atrapados en un aeropuerto descubren que sus vidas están entrelazadas por un evento que ninguno recuerda.</p>
+                            <a href="#" class="show-card__link">Ver más</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ELENCO / CAST -->
+        <section class="section section--alt" id="elenco">
+            <div class="container">
+                <div class="section__header" data-animate>
+                    <span class="section__label">Elenco</span>
+                    <h2 class="section__title">Nuestras Luminarias</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="cast-grid">
+                    <div class="cast-member" data-animate data-animate-delay="0.1">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=20" alt="Valentina Reyes" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Valentina Reyes</h3>
+                        <span class="cast-member__role">Directora Artística</span>
+                    </div>
+
+                    <div class="cast-member" data-animate data-animate-delay="0.2">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=21" alt="Sebastián Mora" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Sebastián Mora</h3>
+                        <span class="cast-member__role">Actor Principal</span>
+                    </div>
+
+                    <div class="cast-member" data-animate data-animate-delay="0.3">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=22" alt="Camila Fuentes" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Camila Fuentes</h3>
+                        <span class="cast-member__role">Actriz</span>
+                    </div>
+
+                    <div class="cast-member" data-animate data-animate-delay="0.4">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=23" alt="Diego Alarcón" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Diego Alarcón</h3>
+                        <span class="cast-member__role">Actor / Dramaturgo</span>
+                    </div>
+
+                    <div class="cast-member" data-animate data-animate-delay="0.5">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=24" alt="Isabella Torres" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Isabella Torres</h3>
+                        <span class="cast-member__role">Diseño Escenográfico</span>
+                    </div>
+
+                    <div class="cast-member" data-animate data-animate-delay="0.6">
+                        <div class="cast-member__photo-wrapper">
+                            <img src="https://picsum.photos/300/300?random=25" alt="Mateo Ríos" class="cast-member__photo">
+                        </div>
+                        <h3 class="cast-member__name">Mateo Ríos</h3>
+                        <span class="cast-member__role">Iluminación</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERÍA / GALLERY -->
+        <section class="section" id="galeria">
+            <div class="container">
+                <div class="section__header" data-animate>
+                    <span class="section__label">Galería</span>
+                    <h2 class="section__title">Momentos en Escena</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="gallery" id="gallery">
+                    <div class="gallery__item gallery__item--tall" data-animate>
+                        <img src="https://picsum.photos/600/900?random=30" alt="Escena de Sombras de Cristal" loading="lazy">
+                    </div>
+                    <div class="gallery__item" data-animate data-animate-delay="0.1">
+                        <img src="https://picsum.photos/600/400?random=31" alt="Ensayo general" loading="lazy">
+                    </div>
+                    <div class="gallery__item" data-animate data-animate-delay="0.2">
+                        <img src="https://picsum.photos/600/400?random=32" alt="Detrás de escena" loading="lazy">
+                    </div>
+                    <div class="gallery__item gallery__item--tall" data-animate data-animate-delay="0.1">
+                        <img src="https://picsum.photos/600/900?random=33" alt="Monólogo" loading="lazy">
+                    </div>
+                    <div class="gallery__item" data-animate data-animate-delay="0.2">
+                        <img src="https://picsum.photos/600/400?random=34" alt="Escena grupal" loading="lazy">
+                    </div>
+                    <div class="gallery__item" data-animate data-animate-delay="0.3">
+                        <img src="https://picsum.photos/600/400?random=35" alt="Aplausos finales" loading="lazy">
+                    </div>
+                    <div class="gallery__item gallery__item--wide" data-animate data-animate-delay="0.2">
+                        <img src="https://picsum.photos/900/400?random=36" alt="Panorámica del escenario" loading="lazy">
+                    </div>
+                    <div class="gallery__item" data-animate data-animate-delay="0.3">
+                        <img src="https://picsum.photos/600/400?random=37" alt="Vestuario" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACTO / CONTACT -->
+        <section class="section section--alt" id="contacto">
+            <div class="container">
+                <div class="section__header" data-animate>
+                    <span class="section__label">Contacto</span>
+                    <h2 class="section__title">Hablemos</h2>
+                    <div class="section__divider"></div>
+                </div>
+
+                <div class="contact">
+                    <form class="contact-form" data-animate data-animate-delay="0.2">
+                        <div class="contact-form__group">
+                            <label for="contact-name" class="contact-form__label">Nombre</label>
+                            <input type="text" id="contact-name" class="contact-form__input" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="contact-form__group">
+                            <label for="contact-email" class="contact-form__label">Correo electrónico</label>
+                            <input type="email" id="contact-email" class="contact-form__input" placeholder="tu@email.com" required>
+                        </div>
+                        <div class="contact-form__group">
+                            <label for="contact-message" class="contact-form__label">Mensaje</label>
+                            <textarea id="contact-message" class="contact-form__input contact-form__textarea" placeholder="Cuéntanos..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-form__submit">Enviar Mensaje</button>
+                    </form>
+
+                    <div class="contact-info" data-animate data-animate-delay="0.4">
+                        <div class="contact-info__block">
+                            <h3 class="contact-info__title">Encuéntranos</h3>
+                            <p class="contact-info__text">
+                                Teatro Municipal<br>
+                                Av. de las Artes 1234<br>
+                                Ciudad, País
+                            </p>
+                        </div>
+                        <div class="contact-info__block">
+                            <h3 class="contact-info__title">Escríbenos</h3>
+                            <p class="contact-info__text">
+                                <a href="mailto:hola@luminarias-teatro.com" class="contact-info__link">hola@luminarias-teatro.com</a>
+                            </p>
+                            <p class="contact-info__text">
+                                <a href="tel:+1234567890" class="contact-info__link">+1 (234) 567-890</a>
+                            </p>
+                        </div>
+                        <div class="contact-info__block">
+                            <h3 class="contact-info__title">Síguenos</h3>
+                            <div class="contact-info__social">
+                                <a href="#" class="social-link" aria-label="Instagram">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                        <circle cx="12" cy="12" r="5"/>
+                                        <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-link" aria-label="Facebook">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-link" aria-label="YouTube">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22.54 6.42a2.78 2.78 0 00-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 00-1.94 2A29 29 0 001 12a29 29 0 00.46 5.58 2.78 2.78 0 001.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 001.94-2A29 29 0 0023 12a29 29 0 00-.46-5.58z"/>
+                                        <polygon points="9.75,15.02 15.5,12 9.75,8.98"/>
+                                    </svg>
+                                </a>
+                                <a href="#" class="social-link" aria-label="TikTok">
+                                    <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M9 12a4 4 0 104 4V4a5 5 0 005 5"/>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__brand">
+                    <span class="footer__logo">Luminarias Teatro</span>
+                    <p class="footer__tagline">Donde la luz encuentra la historia</p>
+                </div>
+                <div class="footer__links">
+                    <a href="#nosotros" class="footer__link">Nosotros</a>
+                    <a href="#producciones" class="footer__link">Producciones</a>
+                    <a href="#elenco" class="footer__link">Elenco</a>
+                    <a href="#galeria" class="footer__link">Galería</a>
+                    <a href="#contacto" class="footer__link">Contacto</a>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; 2026 Luminarias Teatro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         LIGHTBOX (Gallery)
+         ========================================== -->
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+        <button class="lightbox__close" aria-label="Cerrar">&times;</button>
+        <img class="lightbox__image" id="lightbox-image" src="" alt="">
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/curtain.js"></script>
+    <script src="js/navigation.js"></script>
+    <script src="js/scroll-animations.js"></script>
+    <script src="js/spotlight.js"></script>
+</body>
+</html>
